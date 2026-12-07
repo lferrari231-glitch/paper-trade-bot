@@ -1,15 +1,15 @@
 
 === Paper Trading Naive Doppio Momentum ===
-Timestamp UTC: 2026-12-06T00:40:31+00:00
+Timestamp UTC: 2026-12-07T00:47:51+00:00
 File stato:    paper_state.json
 File log:      paper_log.csv
 
 [1/4] Scarico storico daily da Hyperliquid (60 giorni)...
 Prezzi correnti:
-  BTC : $   43,196.00
-  ETH : $    1,336.70
-  SOL : $       57.31
-  BNB : $      426.71
+  BTC : $   46,539.00
+  ETH : $    1,436.30
+  SOL : $       61.26
+  BNB : $      459.45
 
 [2/4] Mark-to-market
   Capitale virtuale corrente: $5,912.66
@@ -18,12 +18,12 @@ Prezzi correnti:
   Posizione aperta:           CASH
 
 [3/4] Calcolo segnale Naive Doppio Momentum (14d + 30d)
-  BTC : mom14d -29.47%  mom30d -43.04%  [--]
-  ETH : mom14d -22.44%  mom30d -40.28%  [--]
-  SOL : mom14d -18.93%  mom30d -36.38%  [--]
-  BNB : mom14d -23.67%  mom30d -38.47%  [--]
+  BTC : mom14d -24.02%  mom30d -38.64%  [--]
+  ETH : mom14d -16.00%  mom30d -35.87%  [--]
+  SOL : mom14d -14.92%  mom30d -31.77%  [--]
+  BNB : mom14d -17.42%  mom30d -33.99%  [--]
   --> Segnale target: CASH (nessun asset eligibile)
 
 [4/4] Decisione di rebalance
-  Ultimo rebalance:  2026-11-30T00:58:08.564665+00:00 (5.99 giorni fa)
-  Non e' ancora tempo di rebalance (prossimo tra 1.01 giorni)
+  Ultimo rebalance:  2026-11-30T00:58:08.564665+00:00 (6.99 giorni fa)
+  Non e' ancora tempo di rebalance (prossimo tra 0.01 giorni)
