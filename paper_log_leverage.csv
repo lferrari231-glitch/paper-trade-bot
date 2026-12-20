@@ -522,3 +522,4 @@ timestamp,event,symbol,mtm_capital,btc,eth,sol,bnb,note
 2026-12-19T14:05:15.836442+00:00,rebalance_hold,CASH,6246.18,47244.00,1564.10,60.29,455.39,"no change"
 2026-12-19T19:48:07.169847+00:00,monitor,CASH,6246.18,47021.00,1548.50,59.91,452.83,"target=None, days_to_rebal=6.76"
 2026-12-19T22:59:00.791813+00:00,monitor,CASH,6246.18,47172.00,1563.00,60.23,454.30,"target=None, days_to_rebal=6.63"
+2026-12-20T04:53:06.019959+00:00,monitor,CASH,6246.18,46455.00,1547.60,59.37,450.19,"target=None, days_to_rebal=6.38"
